@@ -3,12 +3,12 @@ Documentation to inform experimentaion, product design and supporting mini encyc
 ### Production
 * [Structure](Structure)
 * [Water](Water)
-* [Air supply](Air Supply)
-* [special topics](Special topics)
+* [Air Supply](Air Supply)
+* [Special Topics](Special topics)
 *
 
 ### produce
 * [Plants](Plants)
-* [fish](Fish)
-* [mushrooms](mushrooms)
+* [Fish](Fish)
+* [Mushrooms](Mushrooms)
 * 
