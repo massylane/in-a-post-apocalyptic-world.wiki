@@ -1,11 +1,11 @@
 Documentation to inform experimentaion, product design and supporting mini encyclopedia
 
-###Production
+### Production
 * Structure
 * Water
 * Air supply
 
-###produce
+### produce
 * Plants
 * fish
 * mushrooms
