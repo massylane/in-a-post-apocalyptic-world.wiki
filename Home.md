@@ -11,7 +11,7 @@ Documentation to inform experimentaion, product design and supporting mini encyc
 * [Plants](Plants)
 * [Fish](Fish)
 * [Mushrooms](Mushrooms)
-* 
+* [Bugs](Bugs)
 
 ### Produce (medicine)
 *
