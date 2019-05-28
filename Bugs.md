@@ -7,4 +7,4 @@ This however bases the "base feed" on being bran, or bought substrate, can one b
 
 * [what mealworms need](https://www.wildlifehub.com/mealworm-requirements/) 
 
-* [Mealworms in the wild](https://sciencing.com/natural-habitat-mealworms-5875648.html)
+* [Mealworms in the wild](https://sciencing.com/natural-habitat-mealworms-5875648.html) this offers insight on what could potentially be used to farm mealworms. Need to experiment here.
