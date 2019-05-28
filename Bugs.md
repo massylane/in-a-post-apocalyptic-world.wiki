@@ -2,4 +2,4 @@
 
 #### Mealworms
 
-* (how to create a mealworm farm)[https://www.thehappychickencoop.com/make-your-own-mealworm-farm/]
+* [how to create a mealworm](https://www.thehappychickencoop.com/make-your-own-mealworm-farm/)
