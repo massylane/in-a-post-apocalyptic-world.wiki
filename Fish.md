@@ -15,4 +15,6 @@ perfect for smaller systems like that of experiment aquaponics #1
 * [Tilapia myth busting](https://www.mcgill.ca/oss/article/nutrition-quackery/tilapia-and-poop-connection)
 * [Duckweed as free tilapia food](https://www.youtube.com/watch?v=4ksnnwxlq1g)
 
+* [Growing duckweed](https://www.mobot.org/jwcross/duckweed/growing-duckweed.htm)
+
 
