@@ -7,7 +7,7 @@ Simple description will be guide for first
 
 
 
-### Second aquapnics
+### Second aquapnics - Aquaponics #2
 
 * [Starting guide](https://uponics.com/aquaponics-plans/)
 * [BarrelPonics](https://www.instructables.com/id/Barrelponics-Getting-Started-With-Aquaponics/)
