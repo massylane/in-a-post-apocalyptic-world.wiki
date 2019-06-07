@@ -10,6 +10,7 @@ Simple description will be guide for first
 ### Second aquapnics
 
 * [Starting guide](https://uponics.com/aquaponics-plans/)
+* [BarrelPonics](https://www.instructables.com/id/Barrelponics-Getting-Started-With-Aquaponics/)
 
 1 fish per plant!!!
 
