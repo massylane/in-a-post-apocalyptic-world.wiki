@@ -19,7 +19,7 @@ This link suggests a good and cheap way to create fishtanks is using polyurethan
 
 If the barrels don't work this could end up being quite an expensive part of the system. Though it seems as though I could order a 85m3 tank for 300-500 from [here](https://www.alibaba.com/product-detail/Exterior-Wall-Water-borne-Anti-alkalic_502617620.html) though that would have to depend on the space that I find in Bremen.
 
-[Specifics for Tilapia](https://thefishsite.com/articles/tank-culture-of-tilapia)
+
 
 
 #### Structure to hold system
