@@ -19,3 +19,7 @@ Documentation to inform experimentaion, product design and supporting mini encyc
 
 ### Product
 * [Cryo freezing](cryo)
+
+### Arguments for service
+
+* [Aquaculture farming techniques could wipe out biodiversity](https://www.theguardian.com/environment/2019/jun/05/climate-crisis-and-antibiotic-use-could-sink-fish-farming-industry-report)
