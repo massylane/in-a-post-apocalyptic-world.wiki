@@ -13,6 +13,9 @@ Documentation to inform experimentaion, product design and supporting mini encyc
 * [Mushrooms](Mushrooms)
 * [Bugs](Bugs)
 
+### Management
+* [Mineral Flow](Mineral)
+
 ### Produce (medicine)
 *
 
