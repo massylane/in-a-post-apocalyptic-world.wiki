@@ -11,6 +11,8 @@ Simple description will be guide for first
 
 * [Starting guide](https://uponics.com/aquaponics-plans/)
 * [BarrelPonics](https://www.instructables.com/id/Barrelponics-Getting-Started-With-Aquaponics/)
+* [Key points for aquaponic system](http://www.fao.org/zhc/detail-events/en/c/320156/)
+* [yearly cleaning](https://blog.stuppy.com/aquaponics/cleaning-and-restarting-an-aquaponics-system)
 
 1 fish per plant!!!
 
