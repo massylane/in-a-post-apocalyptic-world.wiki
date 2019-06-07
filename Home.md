@@ -4,6 +4,7 @@ Documentation to inform experimentaion, product design and supporting mini encyc
 * [Structure](Structure)
 * [Water](Water)
 * [Air Supply](Air)
+* [Bacteria](Bacteria)
 * [Special Topics](Special)
 *
 
