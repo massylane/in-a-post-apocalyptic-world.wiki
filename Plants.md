@@ -10,7 +10,7 @@ Paper towels / tissue technique
 
 # Aubergine
 
-## [Epic[(https://www.stokeseeds.com/ca/epic-eggplant-hybrid-150b-group)
+## [Epic](https://www.stokeseeds.com/ca/epic-eggplant-hybrid-150b-group)
 This aubergine will produce fruit in 60-64 days
 
 # Beans
