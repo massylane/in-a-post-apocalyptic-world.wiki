@@ -20,6 +20,8 @@ Simple description will be guide for first
 [Polyurethane barrels](https://www.reddit.com/r/aquaponics/comments/3q315h/concerns_with_using_kiddie_pool_as_a_pond/)
 This link suggests a good and cheap way to create fishtanks is using polyurethane barrels, I assume 55 gallons would not be enough on its own to house trout but interesting as a cheaper option. Apparently warehouses and restaurants give them away.
 
+[Super cheap barrels from india?](https://www.indiamart.com/proddetail/hdpe-empty-barrels-12602139891.html)
+
 If the barrels don't work this could end up being quite an expensive part of the system. Though it seems as though I could order a 85m3 tank for 300-500 from [here](https://www.alibaba.com/product-detail/Exterior-Wall-Water-borne-Anti-alkalic_502617620.html) though that would have to depend on the space that I find in Bremen.
 
 
