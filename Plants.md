@@ -6,7 +6,7 @@ plants for production
 Paper towels / tissue technique
 "rock wool" for harder to germinate plants
 
-* [Overview of 7 plants](good starting points)
+* [Overview of 7 plants](http://www.aquasol.org/uploads/7/0/7/0/70700977/guidelines_for_12_common_aquaponic_plants.pdf) Good starting points
 
 # Aubergine
 
