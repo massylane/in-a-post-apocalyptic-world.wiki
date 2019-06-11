@@ -16,6 +16,7 @@ Documentation to inform experimentaion, product design and supporting mini encyc
 
 ### Management
 * [Mineral Flow](Mineral)
+* [Pollination](pollination)
 
 ### Produce (medicine)
 *
